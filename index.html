@@ -22,6 +22,10 @@ body::before {
   height: 100%;
   pointer-events: none;
   opacity: 0.12;
+  background-image: url("data:image/svg+xml,\
+<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 24 24'>\
+<path fill='%23d8a4f2' d='M12 21s-6-4.35-9-7.5C-1 8.5 3 3 7.5 6.5L12 10l4.5-3.5C21 3 25 8.5 21 13.5 18 16.65 12 21 12 21z'/>\
+</svg>");
   background-size: 80px 80px;
 }
 
@@ -120,11 +124,36 @@ input, textarea {
   border: 1px solid #ddd;
 }
 
-/* RESPONSIVO */
 @media (max-width: 600px) {
-  h1 { font-size: 32px; }
-  .slogan { font-size: 18px; }
-  .grid { grid-template-columns: 1fr; }
+  h1 {
+    font-size: 32px;
+  }
+
+  .slogan {
+    font-size: 18px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .flower {
+    padding: 14px;
+  }
+
+  button {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .total {
+    font-size: 22px;
+  }
+
+  .enviar {
+    font-size: 14px;
+    padding: 12px;
+  }
 }
 </style>
 </head>
@@ -139,11 +168,42 @@ input, textarea {
 <p class="info">selecione as flores e quantidades</p>
 
 <div class="grid">
-<div class="flower">Tulipa R$17<br><br><button onclick="alterar('tulipa',-1)">-</button><span id="qtd-tulipa">0</span><button onclick="alterar('tulipa',1)">+</button></div>
-<div class="flower">Rosa R$22<br><br><button onclick="alterar('rosa',-1)">-</button><span id="qtd-rosa">0</span><button onclick="alterar('rosa',1)">+</button></div>
-<div class="flower">Girassol R$25<br><br><button onclick="alterar('girassol',-1)">-</button><span id="qtd-girassol">0</span><button onclick="alterar('girassol',1)">+</button></div>
-<div class="flower">Lavanda R$18<br><br><button onclick="alterar('lavanda',-1)">-</button><span id="qtd-lavanda">0</span><button onclick="alterar('lavanda',1)">+</button></div>
-<div class="flower">Lírio R$20<br><br><button onclick="alterar('lirio',-1)">-</button><span id="qtd-lirio">0</span><button onclick="alterar('lirio',1)">+</button></div>
+
+<div class="flower">
+Tulipa R$33<br><br>
+<button onclick="alterar('tulipa',-1)">-</button>
+<span id="qtd-tulipa">0</span>
+<button onclick="alterar('tulipa',1)">+</button>
+</div>
+
+<div class="flower">
+Rosa R$37<br><br>
+<button onclick="alterar('rosa',-1)">-</button>
+<span id="qtd-rosa">0</span>
+<button onclick="alterar('rosa',1)">+</button>
+</div>
+
+<div class="flower">
+Girassol R$38<br><br>
+<button onclick="alterar('girassol',-1)">-</button>
+<span id="qtd-girassol">0</span>
+<button onclick="alterar('girassol',1)">+</button>
+</div>
+
+<div class="flower">
+Lavanda R$33<br><br>
+<button onclick="alterar('lavanda',-1)">-</button>
+<span id="qtd-lavanda">0</span>
+<button onclick="alterar('lavanda',1)">+</button>
+</div>
+
+<div class="flower">
+Lírio R$35<br><br>
+<button onclick="alterar('lirio',-1)">-</button>
+<span id="qtd-lirio">0</span>
+<button onclick="alterar('lirio',1)">+</button>
+</div>
+
 </div>
 </div>
 
@@ -152,11 +212,42 @@ input, textarea {
 <p class="info">selecione o buquê e quantidade</p>
 
 <div class="grid">
-<div class="flower">Buquê Rapunzel R$55<br><br><button onclick="alterar('rapunzel',-1)">-</button><span id="qtd-rapunzel">0</span><button onclick="alterar('rapunzel',1)">+</button></div>
-<div class="flower">Buquê de Lírios R$86<br><br><button onclick="alterar('liriosb',-1)">-</button><span id="qtd-liriosb">0</span><button onclick="alterar('liriosb',1)">+</button></div>
-<div class="flower">Buquê de Tulipas R$75<br><br><button onclick="alterar('tulipasb',-1)">-</button><span id="qtd-tulipasb">0</span><button onclick="alterar('tulipasb',1)">+</button></div>
-<div class="flower">Buquê de Girassóis R$75<br><br><button onclick="alterar('girassoisb',-1)">-</button><span id="qtd-girassoisb">0</span><button onclick="alterar('girassoisb',1)">+</button></div>
-<div class="flower">Buquê de Rosas R$85<br><br><button onclick="alterar('rosasb',-1)">-</button><span id="qtd-rosasb">0</span><button onclick="alterar('rosasb',1)">+</button></div>
+
+<div class="flower">
+Buquê Rapunzel R$90<br><br>
+<button onclick="alterar('rapunzel',-1)">-</button>
+<span id="qtd-rapunzel">0</span>
+<button onclick="alterar('rapunzel',1)">+</button>
+</div>
+
+<div class="flower">
+Buquê de Lírios R$105<br><br>
+<button onclick="alterar('liriosb',-1)">-</button>
+<span id="qtd-liriosb">0</span>
+<button onclick="alterar('liriosb',1)">+</button>
+</div>
+
+<div class="flower">
+Buquê de Tulipas R$100<br><br>
+<button onclick="alterar('tulipasb',-1)">-</button>
+<span id="qtd-tulipasb">0</span>
+<button onclick="alterar('tulipasb',1)">+</button>
+</div>
+
+<div class="flower">
+Buquê de Girassóis R$125<br><br>
+<button onclick="alterar('girassoisb',-1)">-</button>
+<span id="qtd-girassoisb">0</span>
+<button onclick="alterar('girassoisb',1)">+</button>
+</div>
+
+<div class="flower">
+Buquê de Rosas R$100<br><br>
+<button onclick="alterar('rosasb',-1)">-</button>
+<span id="qtd-rosasb">0</span>
+<button onclick="alterar('rosasb',1)">+</button>
+</div>
+
 </div>
 </div>
 
@@ -165,24 +256,60 @@ input, textarea {
 <p class="info">selecione as flores e quantidades</p>
 
 <div class="grid">
-<div class="flower">Tulipa R$16<br><br><button onclick="alterar('tulipap',-1)">-</button><span id="qtd-tulipap">0</span><button onclick="alterar('tulipap',1)">+</button></div>
-<div class="flower">Rosa R$21<br><br><button onclick="alterar('rosap',-1)">-</button><span id="qtd-rosap">0</span><button onclick="alterar('rosap',1)">+</button></div>
-<div class="flower">Girassol R$24<br><br><button onclick="alterar('girassolp',-1)">-</button><span id="qtd-girassolp">0</span><button onclick="alterar('girassolp',1)">+</button></div>
-<div class="flower">Lavanda R$17<br><br><button onclick="alterar('lavandap',-1)">-</button><span id="qtd-lavandap">0</span><button onclick="alterar('lavandap',1)">+</button></div>
-<div class="flower">Lírio R$19<br><br><button onclick="alterar('liriop',-1)">-</button><span id="qtd-liriop">0</span><button onclick="alterar('liriop',1)">+</button></div>
-</div>
+
+<div class="flower">
+Tulipa R$32<br><br>
+<button onclick="alterar('tulipap',-1)">-</button>
+<span id="qtd-tulipap">0</span>
+<button onclick="alterar('tulipap',1)">+</button>
 </div>
 
-<div class="card">
-<h2>Escolha sua embalagem:</h2>
-<label><input type="radio" name="embalagem" value="15" onchange="calcular()"> Branca e dourada (R$15)</label><br>
-<label><input type="radio" name="embalagem" value="20" onchange="calcular()"> Colorida (R$20)</label>
+<div class="flower">
+Rosa R$36<br><br>
+<button onclick="alterar('rosap',-1)">-</button>
+<span id="qtd-rosap">0</span>
+<button onclick="alterar('rosap',1)">+</button>
+</div>
+
+<div class="flower">
+Girassol R$37<br><br>
+<button onclick="alterar('girassolp',-1)">-</button>
+<span id="qtd-girassolp">0</span>
+<button onclick="alterar('girassolp',1)">+</button>
+</div>
+
+<div class="flower">
+Lavanda R$32<br><br>
+<button onclick="alterar('lavandap',-1)">-</button>
+<span id="qtd-lavandap">0</span>
+<button onclick="alterar('lavandap',1)">+</button>
+</div>
+
+<div class="flower">
+Lírio R$34<br><br>
+<button onclick="alterar('liriop',-1)">-</button>
+<span id="qtd-liriop">0</span>
+<button onclick="alterar('liriop',1)">+</button>
+</div>
+
+</div>
 </div>
 
 <div class="card">
 <h2>Forma de pagamento:</h2>
-<label><input type="radio" name="pagamento" value="Cartão de crédito (+taxa da maquininha)" onchange="calcular()"> Cartão de crédito (+taxa da maquininha)</label><br>
-<label><input type="radio" name="pagamento" value="Pix" onchange="calcular()"> Pix</label>
+
+<label>
+<input type="radio" name="pagamento" value="Cartão">
+Cartão
+</label>
+
+<br>
+
+<label>
+<input type="radio" name="pagamento" value="Pix">
+Pix
+</label>
+
 </div>
 
 <div class="card">
@@ -200,104 +327,159 @@ input, textarea {
 
 <div class="card">
 <h2>Total:</h2>
+
 <p id="total" class="total">R$0</p>
-<p class="frete">o frete é calculado e adicionado pelo WhatsApp</p>
+
+<p class="frete">
+o frete é calculado e adicionado pelo WhatsApp, junto com o pagamento final
+</p>
+
 </div>
 
 <div class="card">
+
 <p><strong>⚠️ Informações Importantes</strong></p>
-<p>As cores das flores devem ser escolhidas no WhatsApp.</p>
+
+<p>
+As cores das flores devem ser escolhidas no WhatsApp.
+</p>
 
 <label>
 <input type="checkbox" id="concordo">
 Concordo com o prazo de 15 dias úteis para produção do buquê personalizado
 </label>
+
 </div>
 
-<button class="enviar" onclick="enviarWhats()">Enviar pedido no WhatsApp</button>
+<button class="enviar" onclick="enviarWhats()">
+Enviar pedido no WhatsApp
+</button>
 
 <script>
+
 let precos = {
-tulipa:17, rosa:22, girassol:25, lavanda:18, lirio:20,
-rapunzel:55, liriosb:86, tulipasb:75, girassoisb:75, rosasb:85,
-tulipap:16, rosap:21, girassolp:24, lavandap:17, liriop:19
+  tulipa:33,
+  rosa:37,
+  girassol:38,
+  lavanda:33,
+  lirio:35,
+
+  rapunzel:90,
+  liriosb:105,
+  tulipasb:100,
+  girassoisb:125,
+  rosasb:100,
+
+  tulipap:32,
+  rosap:36,
+  girassolp:37,
+  lavandap:32,
+  liriop:34
 };
 
 let nomes = {
-tulipa:"Tulipa", rosa:"Rosa", girassol:"Girassol", lavanda:"Lavanda", lirio:"Lírio",
-rapunzel:"Buquê Rapunzel", liriosb:"Buquê de Lírios", tulipasb:"Buquê de Tulipas",
-girassoisb:"Buquê de Girassóis", rosasb:"Buquê de Rosas",
-tulipap:"Tulipa (personalizado)", rosap:"Rosa (personalizado)",
-girassolp:"Girassol (personalizado)", lavandap:"Lavanda (personalizado)", liriop:"Lírio (personalizado)"
+  tulipa:"Tulipa",
+  rosa:"Rosa",
+  girassol:"Girassol",
+  lavanda:"Lavanda",
+  lirio:"Lírio",
+
+  rapunzel:"Buquê Rapunzel",
+  liriosb:"Buquê de Lírios",
+  tulipasb:"Buquê de Tulipas",
+  girassoisb:"Buquê de Girassóis",
+  rosasb:"Buquê de Rosas",
+
+  tulipap:"Tulipa (personalizado)",
+  rosap:"Rosa (personalizado)",
+  girassolp:"Girassol (personalizado)",
+  lavandap:"Lavanda (personalizado)",
+  liriop:"Lírio (personalizado)"
 };
 
 let quantidades = {};
-for(let i in precos){ quantidades[i]=0; }
+
+for(let i in precos){
+  quantidades[i] = 0;
+}
 
 function alterar(tipo, valor){
-quantidades[tipo]+=valor;
-if(quantidades[tipo]<0) quantidades[tipo]=0;
-document.getElementById("qtd-"+tipo).innerText = quantidades[tipo];
-calcular();
+
+  quantidades[tipo] += valor;
+
+  if(quantidades[tipo] < 0){
+    quantidades[tipo] = 0;
+  }
+
+  document.getElementById("qtd-" + tipo).innerText = quantidades[tipo];
+
+  calcular();
 }
 
 function calcular(){
-let total=0;
-for(let t in quantidades){
-total += quantidades[t]*precos[t];
-}
-let emb = document.querySelector('input[name="embalagem"]:checked');
-if(emb) total += Number(emb.value);
-document.getElementById("total").innerText = "R$"+total;
+
+  let total = 0;
+
+  for(let t in quantidades){
+    total += quantidades[t] * precos[t];
+  }
+
+  document.getElementById("total").innerText = "R$" + total;
 }
 
 function enviarWhats(){
 
-let emb = document.querySelector('input[name="embalagem"]:checked');
-let pag = document.querySelector('input[name="pagamento"]:checked');
-let ok = document.getElementById("concordo").checked;
+  let pag = document.querySelector('input[name="pagamento"]:checked');
 
-let nome = document.getElementById("nome").value.trim();
-let cep = document.getElementById("cep").value.trim();
-let cidade = document.getElementById("cidade").value.trim();
-let rua = document.getElementById("rua").value.trim();
-let bairro = document.getElementById("bairro").value.trim();
-let numero = document.getElementById("numero").value.trim();
-let obs = document.getElementById("obs").value.trim();
+  let ok = document.getElementById("concordo").checked;
 
-if(!nome || !cep || !cidade || !rua || !bairro || !numero){
-alert("Preencha todas as informações 😊");
-return;
+  let nome = document.getElementById("nome").value.trim();
+  let cep = document.getElementById("cep").value.trim();
+  let cidade = document.getElementById("cidade").value.trim();
+  let rua = document.getElementById("rua").value.trim();
+  let bairro = document.getElementById("bairro").value.trim();
+  let numero = document.getElementById("numero").value.trim();
+  let obs = document.getElementById("obs").value.trim();
+
+  if(!nome || !cep || !cidade || !rua || !bairro || !numero){
+
+    alert("Preencha todas as informações de envio antes de continuar 😊");
+
+    return;
+  }
+
+  if(!pag){
+
+    alert("Selecione a forma de pagamento 😊");
+
+    return;
+  }
+
+  if(!ok){
+
+    alert("Você precisa concordar com as informações 😊");
+
+    return;
+  }
+
+  let itens = "";
+
+  for(let t in quantidades){
+
+    if(quantidades[t] > 0){
+
+      itens += `• ${quantidades[t]}x ${nomes[t]}%0A`;
+
+    }
+  }
+
+  let total = document.getElementById("total").innerText;
+
+  let msg = `Olá! Gostaria de fazer um pedido:%0A%0A${itens}%0ATotal: ${total}%0AForma de pagamento: ${pag.value}%0A%0A📍 Endereço:%0ANome: ${nome}%0ACEP: ${cep}%0ACidade: ${cidade}%0ARua: ${rua}%0ABairro: ${bairro}%0ANúmero: ${numero}%0AObservações: ${obs}`;
+
+  window.open("https://wa.me/554299849842?text=" + msg);
 }
 
-if(!emb){
-alert("Selecione a embalagem 😊");
-return;
-}
-
-if(!pag){
-alert("Selecione o pagamento 😊");
-return;
-}
-
-if(!ok){
-alert("Você precisa concordar 😊");
-return;
-}
-
-let itens="";
-for(let t in quantidades){
-if(quantidades[t]>0){
-itens += `• ${quantidades[t]}x ${nomes[t]}%0A`;
-}
-}
-
-let total = document.getElementById("total").innerText;
-
-let msg = `Olá! Gostaria de fazer um pedido:%0A%0A${itens}%0ATotal: ${total}%0AForma de pagamento: ${pag.value}%0A%0A📍 Endereço:%0ANome: ${nome}%0ACEP: ${cep}%0ACidade: ${cidade}%0ARua: ${rua}%0ABairro: ${bairro}%0ANúmero: ${numero}%0AObservações: ${obs}`;
-
-window.open("https://wa.me/554299849842?text="+msg);
-}
 </script>
 
 </body>
